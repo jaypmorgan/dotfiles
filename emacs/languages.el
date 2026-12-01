@@ -97,3 +97,6 @@
 	      ("C-c C-r" . cern-root-eval-region)))
   :init
   (setq cern-root-filepath "/opt/homebrew/bin/root"))
+
+(use-package swift-mode
+  :ensure t)
