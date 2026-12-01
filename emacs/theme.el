@@ -32,3 +32,10 @@
   (setq modus-themes-org-blocks 'gray-background)
   (if (display-graphic-p)
       (load-theme 'modus-operandi t)))
+
+;; automatically swap between light and dark when Mac Os changes
+(use-package auto-dark
+  :ensure t
+  :custom
+  (auto-dark-themes '((modus-vivendi) (modus-operandi)))  ; (dark) (light)
+  :init (auto-dark-mode))
