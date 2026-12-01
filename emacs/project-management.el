@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;; project-management.el --- Functions relating to the management of projects, tasks, and time-keeping  -*- lexical-binding: t; -*-
 
 ;; Copyright (C) 2023  MORGAN Jay

@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;--------------------------
 ;; EMACS Configuration File
 ;; Author: Jay Morgan
@@ -14,6 +15,8 @@
 
 ;; set the modifiers for MacOS
 (when (eq system-type 'darwin)
+  (add-to-list 'exec-path "/opt/homebrew/bin")
+  (setenv "PATH" (concat "/opt/homebrew/bin:" (getenv "PATH")))
   (setq mac-command-modifier 'super
         mac-option-modifier 'meta
         mac-control-modifier 'control))
@@ -149,6 +152,18 @@
   (use-package mixed-pitch
     :ensure t
     :hook (org-mode . mixed-pitch-mode))
+
+  ;; Fix pdf-tools build on macOS when another pkg-config shadows Homebrew's
+  ;; (when (eq system-type 'darwin)
+  ;;   (let* ((brew-prefix (string-trim (shell-command-to-string "brew --prefix")))
+  ;;          (brew-bin (concat brew-prefix "/bin"))
+  ;;          (brew-sbin (concat brew-prefix "/sbin"))
+  ;;          (pc-path (concat brew-prefix "/lib/pkgconfig:"
+  ;;                           brew-prefix "/share/pkgconfig")))
+  ;;     (setenv "PATH" (concat brew-bin ":" brew-sbin ":" (getenv "PATH")))
+  ;;     (setq exec-path (append (list brew-bin brew-sbin) exec-path))
+  ;;     (setenv "PKG_CONFIG" (concat brew-bin "/pkg-config"))
+  ;;     (setenv "PKG_CONFIG_PATH" pc-path)))
   
   (use-package pdf-tools ;; better PDF viewing
     :ensure t

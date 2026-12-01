@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; Perhaps the set of plugins that most uses external/complex
 ;; packages.
 

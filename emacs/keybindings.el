@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (cl-defmacro morg-keysbinding (&body body)
   (dolist (k body)
     (eval `(global-set-key (kbd ,(car k)) ',(cadr k)))))

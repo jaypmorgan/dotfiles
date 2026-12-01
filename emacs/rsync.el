@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; Projectile level syncing between local and remote hosts
 ;; set the initial variables to nil
 ;; .dir-local.el should set these at a project level
