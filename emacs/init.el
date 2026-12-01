@@ -249,3 +249,7 @@
                                         ;(load-subsection "notes.el")
   (load-subsection "theme.el")
   (load-subsection "project-management.el"))
+
+(use-package grip-mode
+  :ensure
+  :bind (:map markdown-mode-command-map ("g" . grip-mode)))
