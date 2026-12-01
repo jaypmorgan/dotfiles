@@ -13,7 +13,6 @@
 (if (eq system-type 'darwin)
     (global-set-key (kbd "M-3") '(lambda () (interactive) (insert "#"))))
 
-
 ;; use evil-mode (vim) for editing files
 (use-package evil
   :demand t

@@ -232,6 +232,13 @@
   :ensure t
   :bind ("M-o" . ace-window))
 
+(use-package claude-code-ide
+  :vc (:url "https://github.com/manzaltu/claude-code-ide.el" :rev :newest)
+  :demand t
+  :bind ("C-c C-'" . claude-code-ide-menu)
+  :custom (claude-code-ide-terminal-backend 'vterm)
+  :config (claude-code-ide-emacs-tools-setup))
+
 ;; load the external files from the emacs directory.
 (cl-flet ((load-subsection
 	        (filename)
@@ -242,4 +249,3 @@
                                         ;(load-subsection "notes.el")
   (load-subsection "theme.el")
   (load-subsection "project-management.el"))
-
