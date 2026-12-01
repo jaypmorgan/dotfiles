@@ -4,6 +4,10 @@
 ;; Author: Jay Morgan
 ;;--------------------------
 
+(with-eval-after-load 'warnings
+  (add-to-list 'warning-suppress-types '(files missing-lexbind-cookie))
+  (add-to-list 'warning-suppress-log-types '(files missing-lexbind-cookie)))
+
 (tool-bar-mode -1)
 (scroll-bar-mode -1)
 ;; menu bar for osx is fine.
